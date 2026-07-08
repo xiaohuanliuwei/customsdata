@@ -1,0 +1,4 @@
+interface:
+  display_name: "codex 正在重新连接修复工具"
+  short_description: "诊断并修复 Codex 桌面端反复重连超时问题"
+  default_prompt: "Use $codex-reconnecting-fix to preview, apply, verify, and explain the restart steps for Codex Desktop reconnecting/request timed out issues without TUN mode."
